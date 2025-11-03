@@ -1,0 +1,424 @@
+/* Additional responsive styles */
+@media (max-width: 768px) {
+    .wc-enquiry-popup-content {
+        width: 95%;
+        margin: 10% auto;
+        padding: 15px;
+    }
+    
+    .wc-enquiry-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 16px;
+    }
+}
+
+/* Loading animation */
+.wc-enquiry-loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Form validation styles */
+.wc-enquiry-form input:invalid,
+.wc-enquiry-form textarea:invalid {
+    border-color: #dc3545;
+}
+
+.wc-enquiry-form input:valid,
+.wc-enquiry-form textarea:valid {
+    border-color: #28a745;
+}
+/* Enhanced Product Enquiry Styles */
+
+.wc-enquiry-btn {
+    display: inline-block;
+    background-color: #007cba;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    min-width: 150px;
+}
+
+.wc-enquiry-btn:hover {
+    background-color: #005a87;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.wc-enquiry-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Popup Styles */
+.wc-enquiry-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 99999;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.wc-enquiry-popup-content {
+    position: relative;
+    background-color: #ffffff;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { 
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to { 
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.wc-enquiry-close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.2s ease;
+    line-height: 1;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.wc-enquiry-close:hover {
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+/* Form Styles */
+.wc-enquiry-form {
+    margin-top: 20px;
+}
+
+.wc-enquiry-form h3 {
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.wc-enquiry-form-group {
+    margin-bottom: 20px;
+}
+
+.wc-enquiry-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+.wc-enquiry-form input,
+.wc-enquiry-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.wc-enquiry-form input:focus,
+.wc-enquiry-form textarea:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 3px rgba(0,124,186,0.1);
+}
+
+.wc-enquiry-form input::placeholder,
+.wc-enquiry-form textarea::placeholder {
+    color: #999;
+}
+
+.wc-enquiry-form textarea {
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+}
+
+/* Submit Button */
+.wc-enquiry-submit {
+    background-color: #007cba;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    width: 100%;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.wc-enquiry-submit:hover {
+    background-color: #005a87;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.wc-enquiry-submit:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Loading State */
+.wc-enquiry-loading .wc-enquiry-submit {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.wc-enquiry-loading .wc-enquiry-submit::after {
+    content: '';
+    width: 16px;
+    height: 16px;
+    margin-left: 10px;
+    border: 2px solid transparent;
+    border-top: 2px solid #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Message Styles */
+.wc-enquiry-message {
+    margin-top: 15px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.wc-enquiry-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.wc-enquiry-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Product Info in Popup */
+.wc-enquiry-product-info {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #007cba;
+}
+
+.wc-enquiry-product-info h4 {
+    margin: 0 0 8px 0;
+    color: #333;
+    font-size: 16px;
+}
+
+.wc-enquiry-product-info p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Captcha Styles */
+.wc-enquiry-captcha {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.wc-enquiry-captcha-question {
+    font-weight: 500;
+    color: #333;
+}
+
+.wc-enquiry-captcha input {
+    width: 80px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .wc-enquiry-popup-content {
+        width: 95%;
+        margin: 10% auto;
+        padding: 20px;
+    }
+    
+    .wc-enquiry-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 16px;
+    }
+    
+    .wc-enquiry-form input,
+    .wc-enquiry-form textarea {
+        padding: 15px;
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}
+
+@media (max-width: 480px) {
+    .wc-enquiry-popup-content {
+        margin: 5% auto;
+        padding: 15px;
+    }
+    
+    .wc-enquiry-form h3 {
+        font-size: 20px;
+    }
+}
+
+/* Form Validation States */
+.wc-enquiry-form input:invalid,
+.wc-enquiry-form textarea:invalid {
+    border-color: #dc3545;
+}
+
+.wc-enquiry-form input:valid,
+.wc-enquiry-form textarea:valid {
+    border-color: #28a745;
+}
+
+.wc-enquiry-form .field-error {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5;
+}
+
+.wc-enquiry-form .error-message {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Hide price and add to cart when enabled */
+.wc-enquiry-hide-price .price,
+.wc-enquiry-hide-price .amount {
+    display: none !important;
+}
+
+.wc-enquiry-hide-cart .cart,
+.wc-enquiry-hide-cart .single_add_to_cart_button,
+.wc-enquiry-hide-cart .add_to_cart_button {
+    display: none !important;
+}
+
+/* Elementor Widget Specific Styles */
+.elementor-widget-wc-product-enquiry .wc-enquiry-btn {
+    margin: 0;
+}
+
+/* Admin Styles */
+.wc-enquiry-admin-preview {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+/* RTL Support */
+.rtl .wc-enquiry-close {
+    right: auto;
+    left: 15px;
+}
+
+.rtl .wc-enquiry-product-info {
+    border-left: none;
+    border-right: 4px solid #007cba;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .wc-enquiry-btn {
+        border: 2px solid #000;
+    }
+    
+    .wc-enquiry-form input,
+    .wc-enquiry-form textarea {
+        border: 2px solid #000;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .wc-enquiry-btn,
+    .wc-enquiry-submit,
+    .wc-enquiry-form input,
+    .wc-enquiry-form textarea,
+    .wc-enquiry-close {
+        transition: none;
+    }
+    
+    .wc-enquiry-popup,
+    .wc-enquiry-popup-content {
+        animation: none;
+    }
+    
+    .wc-enquiry-btn:hover,
+    .wc-enquiry-submit:hover {
+        transform: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .wc-enquiry-popup,
+    .wc-enquiry-btn {
+        display: none !important;
+    }
+}
